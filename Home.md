@@ -1,5 +1,13 @@
 # BIDS Shared Memory Library
 
+## For users
+[BVE5 / BVE6での使用方法はこちら](./bve5)  
+[openBVEでの使用方法はこちら](./obve)
+
+## For developers
+[BIDSSMemLibの開発にご協力していただける方へはこちら](./devenv)  
+[BIDSSMemLibを用いてソフトウェアを開発していただける方へはこちら](./devwithbsml)
+
 ## Type of BSML
 ### Simulator Side Plugin
 - [bve5](./bve5)  
