@@ -17,8 +17,11 @@ BVE5向けには「x86」版を, BVE6向けには「x64」版を使用してく�
 画像は, BVE6向けにE217系にインストールする手順を示したものです.
 
 1. ダウンロードして解凍したBIDSSMemLibより, 「TR.BIDSSMemLib.bve5.\<TargetPlatform\>.dll」を適当な(好きな)場所にコピーしてください.
+![dllのコピー](https://github.com/TetsuOtter/BIDSSMemLib/blob/wiki_img/wikiimg/bve5DLL_copy.png)  
 2. E217系車両のATSプラグインが保管されたフォルダを開き, 先ほどコピーした「TR.BIDSSMemLib.bve5.\<TargetPlatform\>.dll」をそこまで移動させてください.
+![dllの移動](https://github.com/TetsuOtter/BIDSSMemLib/blob/wiki_img/wikiimg/bve5DLL.move.png)
 3. 同フォルダ内にあるdetailmodules.txtを開き, 一番上の行に「TR.BIDSSMemLib.bve5.\<TargetPlatform\>.dll」を追記してください.
+![detailmodules.txtへの設定追加](https://github.com/TetsuOtter/BIDSSMemLib/blob/wiki_img/wikiimg/bve5DLL_dmAdd.png)
 
 以上です.
 
